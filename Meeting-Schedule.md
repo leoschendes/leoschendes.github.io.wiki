@@ -3,5 +3,5 @@
 
 | Date | Presenter | Topic |
 | :----: | :---------: | :-----: |
-| 6/13 | Leo | Stuff | 
+| 6/16 | Leo | Stuff | 
 
