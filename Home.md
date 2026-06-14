@@ -1,9 +1,8 @@
-Meeting schedule.
+## Summer, 2026
 
----
 
-<div align="center">
 | Date | Presenter | Topic |
 | :----: | :---------: | :-----: |
 | 6/13 | Leo | Stuff | 
-</div)
+
+as
